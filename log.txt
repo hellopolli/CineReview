@@ -1,0 +1,10 @@
+2026-06-16T18:50:57.019730 | ARQUIVO | Criado novo armazenamento para data/usuarios.dat
+2026-06-16T18:50:57.035712600 | ARQUIVO | Criado novo armazenamento para data/filmes.dat
+2026-06-16T18:50:57.037706500 | ARQUIVO | Criado novo armazenamento para data/series.dat
+2026-06-16T18:50:57.039718300 | ARQUIVO | Criado novo armazenamento para data/documentarios.dat
+2026-06-16T18:50:57.041710700 | ARQUIVO | Criado novo armazenamento para data/avaliacoes.dat
+2026-06-16T18:50:57.043708900 | ARQUIVO | Criado novo armazenamento para data/comentarios.dat
+2026-06-16T18:50:57.044706800 | ARQUIVO | Criado novo armazenamento para data/favoritos.dat
+2026-06-16T18:50:57.046707800 | ARQUIVO | Criado novo armazenamento para data/historico.dat
+2026-06-16T18:50:57.049708500 | ARQUIVO | Criado novo armazenamento para data/categorias.dat
+2026-06-16T18:50:57.564629400 | LOGIN | Sistema iniciado
